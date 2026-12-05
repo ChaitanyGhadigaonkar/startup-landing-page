@@ -1,3 +1,11 @@
-export default function Home() {
-  return <div>NovaDisplay</div>;
-}
+import Hero from "@/components/sections/hero";
+
+const Home = () => {
+  return (
+    <main>
+      <Hero />
+    </main>
+  );
+};
+
+export default Home;

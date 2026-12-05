@@ -19,6 +19,6 @@
 
   <!-- Clean, high-end dark typography (Linear/Vercel style) -->
   <text x="48" y="24" font-family="system-ui, -apple-system, 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#fafafa" letter-spacing="-0.4">
-    Nova<tspan fill="#a1a1aa" font-weight="500">Deploy</tspan>
+    Start<tspan fill="#a1a1aa" font-weight="500">Up</tspan>
   </text>
 </svg>

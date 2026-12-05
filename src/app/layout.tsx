@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 
+import Header from "@/components/header";
 import { ThemeProvider } from "@/context/theme";
 
 import "./globals.css";
@@ -12,7 +13,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "NovaDeploy — Deploy Websites in Seconds",
+  title: "StartUp — Deploy Websites in Seconds",
   description: "Continuous edge deployment platform for modern web teams",
 };
 
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           enableSystem
           disableTransitionOnChange
         >
+          <Header />
           {children}
         </ThemeProvider>
       </body>
