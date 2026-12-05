@@ -110,7 +110,9 @@ const Header = () => {
           </Button>
           <button
             type="button"
-            aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-label={
+              mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"
+            }
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-nav-menu"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
@@ -129,7 +131,9 @@ const Header = () => {
         {mobileMenuOpen && (
           <motion.div
             id="mobile-nav-menu"
-            initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: -8 }}
+            initial={
+              shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: -8 }
+            }
             animate={{ opacity: 1, y: 0 }}
             exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: -8 }}
             transition={{ duration: 0.2, ease: "easeOut" }}

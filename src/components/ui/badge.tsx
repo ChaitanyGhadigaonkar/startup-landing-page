@@ -14,10 +14,8 @@ const Badge = ({
     <span
       className={cn(
         "inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium",
-        variant === "default" &&
-          "border-border bg-muted text-muted-foreground",
-        variant === "accent" &&
-          "border-accent/30 bg-accent/10 text-accent",
+        variant === "default" && "border-border bg-muted text-muted-foreground",
+        variant === "accent" && "border-accent/30 bg-accent/10 text-accent",
         className,
       )}
       {...props}
