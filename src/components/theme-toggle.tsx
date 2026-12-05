@@ -23,7 +23,7 @@ function ThemeToggle() {
 
   if (!mounted) {
     return (
-      <div className="border-border bg-muted inline-flex h-9 w-27 items-center rounded-lg border p-1 opacity-50" />
+      <div className="border-border bg-muted inline-flex h-9 w-24 items-center rounded-lg border p-1 opacity-50" />
     );
   }
 

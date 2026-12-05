@@ -1,40 +1,41 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #09090b;
-  --card: #fcfcfd;
-  --card-foreground: #09090b;
-  --popover: #ffffff;
-  --popover-foreground: #09090b;
-  --primary: #09090b;
-  --primary-foreground: #fafafa;
-  --muted: #f4f4f5;
-  --muted-foreground: #71717a;
-  --accent: #f97316;
-  --accent-foreground: #ffffff;
-  --border: #e4e4e7;
-  --ring: #f97316;
+  --background: var(--color-white);
+  --foreground: var(--color-gray-950);
+  --card: var(--color-white);
+  --card-foreground: var(--color-gray-950);
+  --popover: var(--color-white);
+  --popover-foreground: var(--color-gray-950);
+  --primary: var(--color-neutral-900);
+  --primary-foreground: var(--color-white);
+  --muted: var(--color-gray-100);
+  --muted-foreground: var(--color-gray-600);
+  --accent: var(--color-blue-700);
+  --accent-foreground: var(--color-white);
+  --border: var(--color-gray-200);
+  --ring: var(--color-blue-700);
 }
 
 .dark {
-  --background: #09090b;
-  --foreground: #f4f4f5;
-  --card: #121215;
-  --card-foreground: #fafafa;
-  --popover: #121215;
-  --popover-foreground: #fafafa;
-  --primary: #fafafa;
-  --primary-foreground: #09090b;
-  --muted: #1c1c21;
-  --muted-foreground: #a1a1aa;
-  --accent: #fb923c;
-  --accent-foreground: #09090b;
-  --border: rgba(255, 255, 255, 0.08);
-  --ring: #fb923c;
+  --background: var(--color-gray-950);
+  --foreground: var(--color-gray-200);
+  --card: var(--color-gray-900);
+  --card-foreground: var(--color-gray-50);
+  --popover: var(--color-gray-900);
+  --popover-foreground: var(--color-gray-50);
+  --primary: var(--color-neutral-900);
+  --primary-foreground: var(--color-neutral-200);
+  --muted: var(--color-neutral-800);
+  --muted-foreground: var(--color-neutral-200);
+  --accent: var(--color-blue-800);
+  --accent-foreground: #ffffff;
+  --border: var(--color-neutral-700);
+  --ring: var(--color-blue-800);
 }
 
 @theme inline {
+  /*--animate-aurora: aurora 12s ease infinite alternate;*/
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
