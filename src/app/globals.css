@@ -68,7 +68,7 @@ body {
 }
 
 .text-display-hero {
-  font-size: clamp(2.5rem, 5.5vw + 1rem, 4.75rem);
+  font-size: clamp(2rem, 5.2vw + 0.9rem, 4.75rem);
   line-height: 1.08;
   letter-spacing: -0.045em;
   font-weight: 700;
@@ -100,7 +100,7 @@ body {
 }
 
 .text-body-lead {
-  font-size: clamp(1.0625rem, 0.8vw + 0.85rem, 1.25rem);
+  font-size: clamp(0.975rem, 0.8vw + 0.8rem, 1.25rem);
   line-height: 1.6;
   letter-spacing: -0.011em;
   text-wrap: pretty;
