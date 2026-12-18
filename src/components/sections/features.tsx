@@ -366,9 +366,9 @@ const FeaturesSection = () => {
           </p>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-12">
           {/* Card 1: One click deploy */}
-          <BentoCard className="lg:col-span-7" delay={0}>
+          <BentoCard className="md:col-span-2 lg:col-span-7" delay={0}>
             <DeployPipelineVisual />
             <div className="p-6 pt-2 sm:p-8 sm:pt-2">
               <h3 className="text-display-card text-foreground">
@@ -381,7 +381,7 @@ const FeaturesSection = () => {
           </BentoCard>
 
           {/* Card 2: Intuitive workflow */}
-          <BentoCard className="lg:col-span-5" delay={0.08}>
+          <BentoCard className="md:col-span-1 lg:col-span-5" delay={0.08}>
             <div className="p-6 pb-4 sm:p-8 sm:pb-4">
               <h3 className="text-display-card text-foreground">
                 Intuitive workflow
@@ -395,7 +395,7 @@ const FeaturesSection = () => {
           </BentoCard>
 
           {/* Card 3: Hosting over the edge */}
-          <BentoCard className="lg:col-span-5" delay={0.12}>
+          <BentoCard className="md:col-span-1 lg:col-span-5" delay={0.12}>
             <div className="p-6 pb-0 sm:p-8 sm:pb-0">
               <h3 className="text-display-card text-foreground">
                 Hosting over the edge
@@ -409,7 +409,7 @@ const FeaturesSection = () => {
           </BentoCard>
 
           {/* Card 4: Running out of copy */}
-          <BentoCard className="lg:col-span-7" delay={0.16}>
+          <BentoCard className="md:col-span-2 lg:col-span-7" delay={0.16}>
             <div className="p-6 pb-4 sm:p-8 sm:pb-4">
               <h3 className="text-display-card text-foreground">
                 Running out of copy
