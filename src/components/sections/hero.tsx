@@ -65,7 +65,7 @@ const HeroSection = () => {
 
           <motion.p
             variants={itemVariants}
-            className="text-body-lead text-foreground/80 mt-4 max-w-2xl sm:mt-6"
+            className="text-body-lead text-foreground/80 mt-4 max-w-xl sm:mt-6 sm:max-w-2xl"
           >
             Push your code and let NovaDeploy handle zero-config builds, global
             edge routing, and instant rollbacks—so your team ships faster with
@@ -74,21 +74,29 @@ const HeroSection = () => {
 
           <motion.div
             variants={itemVariants}
-            className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:mt-9 sm:w-auto sm:flex-row sm:gap-4"
+            className="mt-7 flex flex-row flex-wrap items-center justify-center gap-2.5 sm:mt-9 sm:gap-4"
           >
-            <Button variant="accent" size="lg" className="w-full sm:w-auto">
-              <span>Start Deploying Free</span>
-              <ArrowRight className="size-4" />
+            <Button
+              variant="accent"
+              size="lg"
+              className="h-9 px-3.5 text-xs sm:h-11 sm:px-6 sm:text-sm"
+            >
+              <span>Start Deploying</span>
+              <ArrowRight className="size-3.5 sm:size-4" />
             </Button>
-            <Button variant="secondary" size="lg" className="w-full sm:w-auto">
-              <Terminal className="size-4" />
-              <span>View Documentation</span>
+            <Button
+              variant="secondary"
+              size="lg"
+              className="h-9 px-3.5 text-xs sm:h-11 sm:px-6 sm:text-sm"
+            >
+              <Terminal className="size-3.5 sm:size-4" />
+              <span>View Docs</span>
             </Button>
           </motion.div>
 
           <motion.div
             variants={itemVariants}
-            className="mt-8 flex flex-col items-center gap-3 sm:mt-10 sm:flex-row"
+            className="mt-8 flex flex-col items-center gap-2.5 sm:mt-10 sm:flex-row sm:gap-3"
           >
             <div className="flex -space-x-2.5">
               {avatars.map((avatar) => (
@@ -119,7 +127,7 @@ const HeroSection = () => {
             delay: shouldReduceMotion ? 0 : 0.32,
             ease: [0.21, 0.47, 0.32, 0.98],
           }}
-          className="border-border bg-muted dark:bg-muted/60 relative mx-auto mt-14 max-w-5xl rounded-[24px] border p-2 shadow-sm shadow-black/5 sm:mt-20 sm:p-4 dark:shadow-black/15"
+          className="border-border bg-muted dark:bg-muted/60 relative mx-auto mt-16 max-w-5xl rounded-[20px] border p-1.5 shadow-sm shadow-black/5 sm:mt-20 sm:rounded-[24px] sm:p-4 dark:shadow-black/15"
         >
           <div className="border-border bg-background overflow-hidden rounded-[16px] border">
             <Image
