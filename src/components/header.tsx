@@ -16,7 +16,6 @@ import Link from "next/link";
 import Button from "@/components/ui/button";
 import cn from "@/lib/utils";
 
-import logo from "../../public/assets/logos/novadeploy-mark.svg";
 import ThemeToggle from "./theme-toggle";
 
 const navItems = ["Features", "Pricing", "FAQ"];
@@ -35,6 +34,7 @@ const Header = () => {
   return (
     <header className="fixed top-0 right-0 left-0 z-50 px-4">
       <motion.div
+        initial={false}
         animate={
           scrolled
             ? {
@@ -55,15 +55,20 @@ const Header = () => {
               }
         }
         className={cn(
-          "mx-auto mt-4 flex w-full items-center justify-between rounded-2xl border px-4 py-2 transition-[background-color,border-color,box-shadow] duration-300",
+          "mx-auto mt-4 flex w-full max-w-5xl items-center justify-between rounded-2xl border px-4 py-2 transition-[background-color,border-color,box-shadow] duration-300",
           "backdrop-blur-xl backdrop-saturate-150",
           scrolled
-            ? "border-border/80 bg-background/85 shadow-lg shadow-black/5 dark:shadow-black/30"
+            ? "border-border/80 bg-background/85 shadow-sm shadow-black/5 dark:shadow-black/15"
             : "border-border/50 bg-background/60 shadow-none",
         )}
       >
         <Link href="/" className="flex items-center gap-2">
-          <Image src={logo} alt="NovaDeploy" width={28} height={28} />
+          <Image
+            src={"/assets/logos/novadeploy-mark.svg"}
+            alt="NovaDeploy"
+            width={28}
+            height={28}
+          />
           <span className="text-sm font-semibold tracking-tight">
             NovaDeploy
           </span>
@@ -139,7 +144,7 @@ const Header = () => {
             transition={{ duration: 0.2, ease: "easeOut" }}
             className={cn(
               "mx-auto mt-2 w-full max-w-5xl rounded-2xl border p-4 md:hidden",
-              "border-border/80 bg-background/95 shadow-lg shadow-black/5 backdrop-blur-xl backdrop-saturate-150 dark:shadow-black/30",
+              "border-border/80 bg-background/95 shadow-sm shadow-black/5 backdrop-blur-xl backdrop-saturate-150 dark:shadow-black/15",
             )}
           >
             <nav className="flex flex-col gap-1">

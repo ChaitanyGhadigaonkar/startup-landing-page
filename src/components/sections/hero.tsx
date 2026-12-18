@@ -1,9 +1,12 @@
 "use client";
 
+import { useRef } from "react";
+
 import { ArrowRight, Terminal } from "lucide-react";
 import { type Variants, motion, useReducedMotion } from "motion/react";
 import Image from "next/image";
 
+import HeroBeams from "@/components/effects/hero-beams";
 import Button from "@/components/ui/button";
 import Container from "@/components/ui/container";
 
@@ -26,6 +29,7 @@ const containerVariants: Variants = {
 
 const HeroSection = () => {
   const shouldReduceMotion = useReducedMotion();
+  const dashboardRef = useRef<HTMLDivElement>(null);
 
   const itemVariants: Variants = {
     hidden: {
@@ -44,7 +48,8 @@ const HeroSection = () => {
 
   return (
     <section className="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28">
-      <Container>
+      <HeroBeams targetRef={dashboardRef} />
+      <Container className="relative z-10">
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -103,6 +108,30 @@ const HeroSection = () => {
               engineering teams worldwide
             </p>
           </motion.div>
+        </motion.div>
+
+        <motion.div
+          ref={dashboardRef}
+          initial={{ opacity: 0, y: shouldReduceMotion ? 0 : 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: shouldReduceMotion ? 0 : 0.55,
+            delay: shouldReduceMotion ? 0 : 0.32,
+            ease: [0.21, 0.47, 0.32, 0.98],
+          }}
+          className="border-border bg-muted dark:bg-muted/60 relative mx-auto mt-14 max-w-5xl rounded-[24px] border p-2 shadow-sm shadow-black/5 sm:mt-20 sm:p-4 dark:shadow-black/15"
+        >
+          <div className="border-border bg-background overflow-hidden rounded-[16px] border">
+            <Image
+              src="/assets/hero-dashboard.png"
+              alt="NovaDeploy production dashboard preview"
+              width={1408}
+              height={768}
+              priority
+              sizes="(max-width: 1024px) 100vw, 1024px"
+              className="h-auto w-full object-cover"
+            />
+          </div>
         </motion.div>
       </Container>
     </section>
