@@ -20,20 +20,20 @@
 }
 
 .dark {
-  --background: var(--color-gray-950);
-  --foreground: var(--color-gray-200);
-  --card: var(--color-gray-900);
-  --card-foreground: var(--color-gray-50);
-  --popover: var(--color-gray-900);
-  --popover-foreground: var(--color-gray-50);
-  --primary: var(--color-neutral-900);
-  --primary-foreground: var(--color-neutral-200);
-  --muted: var(--color-neutral-800);
-  --muted-foreground: var(--color-neutral-200);
-  --accent: var(--color-blue-800);
+  --background: var(--color-zinc-950);
+  --foreground: var(--color-zinc-50);
+  --card: #111114;
+  --card-foreground: var(--color-zinc-50);
+  --popover: #111114;
+  --popover-foreground: var(--color-zinc-50);
+  --primary: var(--color-zinc-900);
+  --primary-foreground: var(--color-zinc-100);
+  --muted: var(--color-zinc-900);
+  --muted-foreground: var(--color-zinc-400);
+  --accent: var(--color-blue-600);
   --accent-foreground: #ffffff;
-  --border: var(--color-neutral-700);
-  --ring: var(--color-blue-800);
+  --border: rgb(255 255 255 / 0.1);
+  --ring: var(--color-blue-500);
 }
 
 @theme inline {
