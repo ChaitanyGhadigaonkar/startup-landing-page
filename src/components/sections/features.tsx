@@ -221,7 +221,9 @@ const WorkflowVisual = () => {
                   <CheckCircle2
                     className={cn(
                       "h-3.5 w-3.5",
-                      step.done ? "text-emerald-500" : "text-accent",
+                      step.done
+                        ? "text-emerald-500"
+                        : "text-accent dark:text-blue-400",
                     )}
                   />
                 </div>
@@ -268,7 +270,7 @@ const CopyGeneratorVisual = () => {
 
           <div className="flex min-w-0 flex-1 items-end gap-1">
             <div className="border-border/70 bg-background text-foreground -mb-px inline-flex items-center gap-1.5 rounded-t-lg border border-b-0 px-3 py-1.5 text-[11px] font-medium">
-              <Sparkles className="text-accent h-3 w-3 shrink-0" />
+              <Sparkles className="text-accent h-3 w-3 shrink-0 dark:text-blue-400" />
               <span className="truncate">Copy Assistant</span>
             </div>
             <div className="text-muted-foreground hidden items-center rounded-t-lg px-3 py-1.5 text-[11px] sm:inline-flex">
@@ -309,7 +311,7 @@ const CopyGeneratorVisual = () => {
                   className={cn(
                     "shrink-0 rounded-full px-2 py-0.5 text-[10px] font-medium",
                     item.active
-                      ? "bg-accent/15 text-accent"
+                      ? "bg-accent/15 text-accent dark:bg-blue-500/20 dark:text-blue-300"
                       : "bg-muted text-muted-foreground",
                   )}
                 >
