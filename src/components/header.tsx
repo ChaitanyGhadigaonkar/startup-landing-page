@@ -18,7 +18,7 @@ import cn from "@/lib/utils";
 
 import ThemeToggle from "./theme-toggle";
 
-const navItems = ["Features", "Pricing", "FAQ"];
+const navItems = ["Features", "Pricing", "Contact"];
 
 const Header = () => {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);

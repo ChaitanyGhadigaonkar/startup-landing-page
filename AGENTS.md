@@ -1,5 +1,30 @@
 AGENTS.md
 
+## Git & Ship Workflow
+
+- **Never commit directly to `main`.**
+- Always ship changes via `pnpm ship` (`scripts/ship.sh`), which creates a GitHub issue, checks out `issue<N>`, commits, pushes, and opens a PR against `main`.
+- `scripts/ship.sh` auto-stages `src/ public/ .github/ scripts/ package.json pnpm-lock.yaml next.config.ts` only when nothing is staged. Pre-stage any extra files (e.g., `.gitignore`, `AGENTS.md`) before running `pnpm ship`.
+
+## Package Manager & Lockfile Formatting
+
+- Always use `pnpm` (never `npm`, to avoid generating `package-lock.json`).
+- After any dependency change (`pnpm add` / `pnpm remove`), run `pnpm exec prettier --write pnpm-lock.yaml` so CI's `pnpm format:check` passes.
+
+## Pre-Ship Checks
+
+- Run `pnpm lint`, `pnpm format:check` (or `pnpm exec prettier --check` on touched files), and `pnpm build` before shipping.
+- Verify UI changes in both **light and dark** modes and at **desktop (`1280x900`)** and **mobile (`375x667`)** viewports.
+
+## UI & Motion Conventions
+
+- Use theme tokens from `src/app/globals.css` (`bg-background`, `bg-card`, `border-border`, `text-foreground`, `text-muted-foreground`, `--accent`) for light/dark parity.
+- Respect `useReducedMotion()` from `motion/react` on all animations.
+
+## Design Inspiration
+
+- Reference template: `https://ui.aceternity.com/template-preview/startup-landing-page-template`
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
