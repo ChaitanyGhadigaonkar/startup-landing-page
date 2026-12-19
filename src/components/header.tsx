@@ -55,7 +55,7 @@ const Header = () => {
               }
         }
         className={cn(
-          "mx-auto mt-4 flex w-full max-w-5xl items-center justify-between rounded-2xl border px-4 py-2 transition-[background-color,border-color,box-shadow] duration-300",
+          "mx-auto mt-4 flex w-full max-w-5xl items-center justify-between rounded-2xl border px-4 py-2 transition-[background-color,border-color,box-shadow] duration-300 sm:px-5",
           "backdrop-blur-xl backdrop-saturate-150",
           scrolled
             ? "border-border/80 bg-background/85 shadow-sm shadow-black/5 dark:shadow-black/15"
@@ -69,7 +69,7 @@ const Header = () => {
             width={28}
             height={28}
           />
-          <span className="text-sm font-semibold tracking-tight">
+          <span className="text-sm font-semibold tracking-[-0.015em]">
             NovaDeploy
           </span>
         </Link>
@@ -83,7 +83,7 @@ const Header = () => {
               href={`#${item.toLowerCase()}`}
               key={item}
               className={cn(
-                "relative rounded-full px-5 py-1.5 text-sm font-medium transition-colors duration-150 focus-visible:outline-none",
+                "relative rounded-full px-4 py-1.5 text-sm font-medium transition-colors duration-150 focus-visible:outline-none",
                 activeIndex === index
                   ? "text-foreground"
                   : "text-foreground/75 hover:text-foreground",

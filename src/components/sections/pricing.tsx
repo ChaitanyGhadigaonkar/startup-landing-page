@@ -75,13 +75,13 @@ const PricingSection = () => {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="pricing" className="scroll-mt-24 py-20 sm:py-28">
+    <section id="pricing" className="scroll-mt-24 py-20 sm:py-28 lg:py-32">
       <Container>
-        <div className="mx-auto max-w-2xl text-center">
+        <div className="mx-auto max-w-xl text-center">
           <h2 className="text-display-section text-foreground">
             Simple, predictable pricing
           </h2>
-          <p className="text-body-lead text-muted-foreground mt-4">
+          <p className="text-body-lead text-muted-foreground mx-auto mt-3 max-w-md">
             Start free, scale seamlessly as your deployments grow.
           </p>
 
@@ -130,7 +130,7 @@ const PricingSection = () => {
           </div>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 lg:items-stretch">
+        <div className="mt-12 grid grid-cols-1 gap-5 sm:mt-16 sm:gap-6 md:grid-cols-2 lg:grid-cols-3 lg:items-stretch">
           {PRICING_TIERS.map((tier, index) => {
             const price =
               billing === "monthly" ? tier.monthlyPrice : tier.annualPrice;
@@ -167,14 +167,14 @@ const PricingSection = () => {
                     )}
                   </div>
 
-                  <p className="text-muted-foreground mt-2 text-sm leading-relaxed">
+                  <p className="text-muted-foreground mt-1.5 text-sm leading-relaxed">
                     {tier.description}
                   </p>
 
                   <div className="mt-6 flex items-baseline gap-1.5">
                     {price !== null ? (
                       <>
-                        <span className="text-foreground text-4xl font-bold tracking-tight tabular-nums">
+                        <span className="text-foreground text-4xl font-semibold tracking-tight tabular-nums">
                           ${price}
                         </span>
                         <span className="text-muted-foreground text-sm">
@@ -182,7 +182,7 @@ const PricingSection = () => {
                         </span>
                       </>
                     ) : (
-                      <span className="text-foreground text-4xl font-bold tracking-tight">
+                      <span className="text-foreground text-4xl font-semibold tracking-tight">
                         Custom
                       </span>
                     )}

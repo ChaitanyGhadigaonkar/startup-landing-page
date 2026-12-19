@@ -179,7 +179,7 @@ const WorkflowVisual = () => {
   ];
 
   return (
-    <div className="px-6 pt-2 sm:px-8">
+    <div className="px-6 pt-2 sm:px-7">
       <div className="border-border bg-background overflow-hidden rounded-t-2xl border border-b-0 p-4 sm:p-5">
         <div className="border-border/70 flex items-center justify-between border-b pb-3">
           <div className="flex items-center gap-2">
@@ -254,7 +254,7 @@ const CopyGeneratorVisual = () => {
   ];
 
   return (
-    <div className="px-6 pt-2 sm:px-8">
+    <div className="px-6 pt-2 sm:px-7">
       <div className="border-border bg-background overflow-hidden rounded-t-2xl border border-b-0">
         {/* macOS window titlebar with tabs */}
         <div className="border-border/70 bg-muted/50 flex items-end justify-between gap-3 border-b px-4 pt-2.5">
@@ -355,26 +355,26 @@ const BentoCard = ({ children, className, delay = 0 }: BentoCardProps) => {
 
 const FeaturesSection = () => {
   return (
-    <section id="features" className="scroll-mt-24 py-20 sm:py-28">
+    <section id="features" className="scroll-mt-24 py-20 sm:py-28 lg:py-32">
       <Container>
-        <div className="mx-auto max-w-2xl text-center">
+        <div className="mx-auto max-w-xl text-center">
           <h2 className="text-display-section text-foreground">
             Deployments made easy
           </h2>
-          <p className="text-body-lead text-muted-foreground mt-4">
+          <p className="text-body-lead text-muted-foreground mx-auto mt-3 max-w-md">
             Deploy with ease, leave complexities to us.
           </p>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-12">
+        <div className="mt-12 grid grid-cols-1 gap-5 sm:mt-16 sm:gap-6 md:grid-cols-2 lg:grid-cols-12">
           {/* Card 1: One click deploy */}
           <BentoCard className="md:col-span-2 lg:col-span-7" delay={0}>
             <DeployPipelineVisual />
-            <div className="p-6 pt-2 sm:p-8 sm:pt-2">
+            <div className="p-6 pt-2 sm:p-7 sm:pt-2">
               <h3 className="text-display-card text-foreground">
                 One click deploy
               </h3>
-              <p className="text-muted-foreground mt-2 text-sm leading-relaxed sm:text-base">
+              <p className="text-muted-foreground mt-1.5 max-w-md text-sm leading-relaxed">
                 Deploy your app in seconds, with our one click deploy feature.
               </p>
             </div>
@@ -382,11 +382,11 @@ const FeaturesSection = () => {
 
           {/* Card 2: Intuitive workflow */}
           <BentoCard className="md:col-span-1 lg:col-span-5" delay={0.08}>
-            <div className="p-6 pb-4 sm:p-8 sm:pb-4">
+            <div className="p-6 pb-4 sm:p-7 sm:pb-4">
               <h3 className="text-display-card text-foreground">
                 Intuitive workflow
               </h3>
-              <p className="text-muted-foreground mt-2 text-sm leading-relaxed sm:text-base">
+              <p className="text-muted-foreground mt-1.5 max-w-sm text-sm leading-relaxed">
                 With our intuitive workflow, you can easily manage your app
                 without complex steps.
               </p>
@@ -396,11 +396,11 @@ const FeaturesSection = () => {
 
           {/* Card 3: Hosting over the edge */}
           <BentoCard className="md:col-span-1 lg:col-span-5" delay={0.12}>
-            <div className="p-6 pb-0 sm:p-8 sm:pb-0">
+            <div className="p-6 pb-0 sm:p-7 sm:pb-0">
               <h3 className="text-display-card text-foreground">
                 Hosting over the edge
               </h3>
-              <p className="text-muted-foreground mt-2 text-sm leading-relaxed sm:text-base">
+              <p className="text-muted-foreground mt-1.5 max-w-sm text-sm leading-relaxed">
                 With our edge network, we host your website by going into each
                 city by ourselves.
               </p>
@@ -410,11 +410,11 @@ const FeaturesSection = () => {
 
           {/* Card 4: Running out of copy */}
           <BentoCard className="md:col-span-2 lg:col-span-7" delay={0.16}>
-            <div className="p-6 pb-4 sm:p-8 sm:pb-4">
+            <div className="p-6 pb-4 sm:p-7 sm:pb-4">
               <h3 className="text-display-card text-foreground">
                 Running out of copy
               </h3>
-              <p className="text-muted-foreground mt-2 text-sm leading-relaxed sm:text-base">
+              <p className="text-muted-foreground mt-1.5 max-w-md text-sm leading-relaxed">
                 You are running out of copy for your website, we can generate
                 copy for you.
               </p>
