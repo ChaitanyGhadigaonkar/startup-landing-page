@@ -189,7 +189,7 @@ const WorkflowVisual = () => {
             </span>
           </div>
           <span className="border-border bg-muted text-muted-foreground rounded-full border px-2.5 py-0.5 font-mono text-[11px]">
-            novadeploy.app
+            startup.app
           </span>
         </div>
 
@@ -279,7 +279,7 @@ const CopyGeneratorVisual = () => {
           </div>
 
           <span className="text-muted-foreground hidden pb-2 font-mono text-[10px] sm:inline">
-            novadeploy.app/ai
+            startup.app/ai
           </span>
         </div>
 
