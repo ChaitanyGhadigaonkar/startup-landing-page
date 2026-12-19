@@ -67,7 +67,7 @@ const HeroSection = () => {
             variants={itemVariants}
             className="text-body-lead text-muted-foreground mt-4 max-w-lg sm:mt-5"
           >
-            Push your code and let NovaDeploy handle zero-config builds, global
+            Push your code and let StartUp handle zero-config builds, global
             edge routing, and instant rollbacks—so your team ships faster with
             zero infrastructure overhead.
           </motion.p>
@@ -131,13 +131,24 @@ const HeroSection = () => {
         >
           <div className="border-border bg-background overflow-hidden rounded-[16px] border">
             <Image
-              src="/assets/hero-dashboard.png"
-              alt="NovaDeploy production dashboard preview"
-              width={1408}
-              height={768}
+              src="/assets/hero-dashboard-light.png"
+              alt="StartUp production dashboard preview"
+              width={2816}
+              height={1536}
               priority
+              unoptimized
               sizes="(max-width: 1024px) 100vw, 1024px"
-              className="h-auto w-full object-cover"
+              className="h-auto w-full object-cover dark:hidden"
+            />
+            <Image
+              src="/assets/hero-dashboard-dark.png"
+              alt="StartUp production dashboard preview"
+              width={2816}
+              height={1536}
+              priority
+              unoptimized
+              sizes="(max-width: 1024px) 100vw, 1024px"
+              className="hidden h-auto w-full object-cover dark:block"
             />
           </div>
         </motion.div>

@@ -64,13 +64,14 @@ const Header = () => {
       >
         <Link href="/" className="flex items-center gap-2">
           <Image
-            src={"/assets/logos/novadeploy-mark.svg"}
-            alt="NovaDeploy"
-            width={28}
-            height={28}
+            src={"/assets/logos/startup-mark.svg"}
+            alt="StartUp"
+            width={29}
+            height={24}
+            className="h-6 w-auto"
           />
           <span className="text-sm font-semibold tracking-[-0.015em]">
-            NovaDeploy
+            StartUp
           </span>
         </Link>
 
