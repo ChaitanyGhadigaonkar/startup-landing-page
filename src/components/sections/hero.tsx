@@ -135,7 +135,7 @@ const HeroSection = () => {
               alt="StartUp production dashboard preview"
               width={2816}
               height={1536}
-              priority
+              preload
               unoptimized
               sizes="(max-width: 1024px) 100vw, 1024px"
               className="h-auto w-full object-cover dark:hidden"
@@ -145,7 +145,7 @@ const HeroSection = () => {
               alt="StartUp production dashboard preview"
               width={2816}
               height={1536}
-              priority
+              preload
               unoptimized
               sizes="(max-width: 1024px) 100vw, 1024px"
               className="hidden h-auto w-full object-cover dark:block"
